@@ -64,38 +64,6 @@ python3 -m http.server 8080
 The `sample/` folder has two short PDFs and a draft paragraph that copies from one of
 them, if you want something to try before importing your own library.
 
-## Put it on GitHub Pages with your own subdomain
-
-1. Create a new **public** repository, for example `provenance-web`.
-2. From this folder:
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Provenance Web"
-   git branch -M main
-   git remote add origin git@github.com:<your-user>/provenance-web.git
-   git push -u origin main
-   ```
-
-3. Repository **Settings → Pages**: Source = *Deploy from a branch*, Branch = `main`,
-   Folder = `/ (root)`, then Save.
-4. Repository **Settings → Pages → Custom domain**: enter
-   `provenance.ahmedabdelmageed.me` and Save. The `CNAME` file in this repo already holds
-   that name, so this step usually fills itself in.
-5. At your DNS provider, add one record:
-
-   | Type  | Name         | Value                     |
-   |-------|--------------|---------------------------|
-   | CNAME | `provenance` | `<your-user>.github.io`   |
-
-6. Wait for the DNS check, then tick **Enforce HTTPS** once the certificate is issued.
-
-The site is then at `https://provenance.ahmedabdelmageed.me`. No build step, no
-dependencies to install, no GitHub Action: the files in the repository are the site.
-
----
-
 ## Your data
 
 - The library lives in IndexedDB inside this browser, under this origin.
