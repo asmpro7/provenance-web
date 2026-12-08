@@ -1,0 +1,13 @@
+{
+  "name": "Provenance",
+  "short_name": "Provenance",
+  "description": "A research library that checks its own sources: upload PDFs, add records by DOI, organise collections, and check a paper for copied and uncited text.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f2",
+  "theme_color": "#14624f",
+  "icons": [
+    { "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

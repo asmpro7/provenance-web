@@ -1,0 +1,17 @@
+Reading notes on sequence models
+
+Introduction
+
+Sequence models are the part of machine learning I keep coming back to, and the literature has changed faster than the course notes I was taught from. The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and
+
+These architectures are usually described as a single idea that arrived at once, which is not how they were built.
+
+Discussion
+
+Recurrent neural networks, long short-term memory [ 13 ] and gated recurrent [ 7 ] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [ 35 , 2 , 5 ]. Numerous efforts have since continued to push the boundaries of recurrent language models and encoder-decoder architectures [38, 24, 15]. Recur (Vaswani et al., 2017)
+
+What the paper does not say out loud is how much of the gain comes from the training setup rather than the architecture, and the ablation tables only partly answer it.
+
+Conclusion
+
+The interesting question now is not which architecture wins but what the training cost buys, and whether the same result holds on data small enough to fit in one experiment.
